@@ -1,8 +1,8 @@
 {
   "core": "Duodécima Core",
   "schemaVersion": 2,
-  "contentVersion": "2026.12.04.1",
-  "updatedAt": "2026-12-04",
+  "contentVersion": "2026.12.05.1",
+  "updatedAt": "2026-12-05",
   "status": "canonical-phase-2",
   "counts": {
     "deities": 54,
@@ -25,9 +25,11 @@
     "aliases": "data/aliases.json",
     "magic": "data/magia.json",
     "godsSupplement": "data/proles-2026-10.json",
-    "abilityAdjustments": "data/ajustes-habilidades-2026-11.json"
+    "abilityAdjustments": "data/ajustes-habilidades-2026-11.json",
+    "rebentoBlessings": "data/bencaos-rebentos.json"
   },
   "notes": [
+    "05/12: Bênçãos dos Rebentos em data/bencaos-rebentos.json (rebentoBlessings): uma bênção por Rebento, com texto oficial, personagem e efeitos estruturados para a ficha.",
     "15/11: regras completas de magia, exceções de estaca 30 para proles mágicas, +2 resistência de forja de Vulcano e cinco revisões de habilidades em camada canônica de ajustes.",
     "Tempestas e Cloacina adicionadas em 2026-10-21 via dados complementares canônicos, consumidos por Guia e Ficha.",
     "Talentos revisados em 2026-10-02: o padrão passa a ser uma única aquisição, salvo quando o próprio talento autoriza repetição; Adepto Elemental, Campeão e Aumento de Atributo são repetíveis conforme suas descrições.",

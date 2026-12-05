@@ -45,3 +45,8 @@
 ## 2026-12-04 · v2026.12.04.1
 - Magia: a exceção de afinidade mágica de **Somnium** passa a valer para todos os deuses do sonho: Somnos, Somnia, Fântaso e Fobetor (confirmado pela Staff). Com Jano, Libitina e Trivia, essas proles mantêm todas as passivas e as quatro primeiras ativas até a estaca 30 mesmo sendo mágicas; as demais proles mágicas seguem na segunda estaca (29).
 - `data/magia.json` e `magic.js`: `divineAbilityProgression.magicalAffinityDeities` inclui `somnos`, `fantaso` e `fobetor`; aliases `somnus`, `phantasos`, `phantasus` e `phobetor`; novo campo `somniumDeities`.
+
+## 2026-12-05 · v2026.12.05.1
+- **Bênçãos dos Rebentos**: novo `data/bencaos-rebentos.json` (chave `rebentoBlessings` no manifest), com uma bênção por Rebento: texto oficial, deus que concede, personagem e efeitos estruturados (`abilityDc`, `conditionImmunity`, `conditionalResistance`, `construct`, `healingEcho`) e usos limitados (`usage`).
+- Primeiras bênçãos: Charme Infalível (Vênus · Cerise Mae Augustus), Dádiva do Terror (Metus · Cassius C. Augustus), Dádiva do Espírito da Noite (Proserpina · Cyrus Aurelius Torres), Dádiva do Combate Vitorioso (Victoria · Simran Hassan Singh), Ápice da Criação (Vulcano · Cassiopéia Décimus Brutus) e Abraço Materno (Vesta · Artie M. Jaikieow).
+- `scripts/validate.mjs` confere deuses, habilidades e condições citados pelas bênçãos.

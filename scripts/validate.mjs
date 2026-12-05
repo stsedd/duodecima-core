@@ -194,6 +194,25 @@ const variants=auto?.blocks?.find(x=>x.type==='variants')?.items||[];
 if(variants.length!==3) errors.push('Vulcano/Autômato deve ter 3 chassis estruturados.');
 if((auto?.tiers||[]).length) errors.push('Autômato não deve ter estacas globais; pertencem aos chassis.');
 
+// Bênçãos dos Rebentos: cada efeito precisa apontar para deus, habilidade e condição que existem.
+if(m.files.rebentoBlessings){
+  const rb=read(m.files.rebentoBlessings);
+  unique(rb.blessings,'bênçãos dos rebentos');
+  const condIds=new Set(c.conditions.map(x=>x.id));
+  const effectTypes=new Set(Object.keys(rb.effectTypes||{}));
+  for(const b of rb.blessings||[]){
+    if(!deity(b.deityId)) errors.push(`Bênção ${b.id}: deus inexistente ${b.deityId}.`);
+    if(!b.character?.name||!deity(b.character?.godId)) errors.push(`Bênção ${b.id}: personagem sem nome ou com deus inexistente.`);
+    if(!String(b.text||'').trim()) errors.push(`Bênção ${b.id} sem texto.`);
+    if(b.usage&&!(Number(b.usage.max)>0&&['rest','round','manual'].includes(b.usage.reset))) errors.push(`Bênção ${b.id}: usage inválido.`);
+    for(const e of b.effects||[]){
+      if(!effectTypes.has(e.type)) errors.push(`Bênção ${b.id}: efeito desconhecido ${e.type}.`);
+      for(const id of [e.abilityId,...(e.abilityIds||[])].filter(Boolean)) if(!ability(deity(e.godId),id)) errors.push(`Bênção ${b.id}: habilidade inexistente ${e.godId}/${id}.`);
+      for(const id of e.conditions||[]) if(!condIds.has(id)) errors.push(`Bênção ${b.id}: condição inexistente ${id}.`);
+    }
+  }
+}
+
 if(m.schemaVersion!==2||d.schemaVersion!==2) errors.push('Manifest e deuses.json devem declarar schemaVersion 2.');
 if(equipment.schemaVersion!==2) errors.push('equipamentos.json deve declarar schemaVersion 2.');
 

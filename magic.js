@@ -24,8 +24,9 @@ window.DUODECIMA_MAGIC = {
   highCircleUses: {6:2,7:2,8:1,9:1},
   divineAbilityProgression: {
     magicalCharacterDefaultMaximumStake: 29,
-    magicalAffinityDeities: ['jano','libitina','trivia','somnia'],
-    additionalAcceptedAliases: ['janus','somnium'],
+    // Somnium = os deuses do sonho (Somnos, Somnia, Fântaso e Fobetor), confirmado pela Staff em 04/12/2026.
+    magicalAffinityDeities: ['jano','libitina','trivia','somnos','somnia','fantaso','fobetor'],
+    additionalAcceptedAliases: ['janus','somnium','somnus','phantasos','phantasus','phobetor'],
     exemptPassiveAbilities: true,
     exemptFirstActiveAbilities: 4,
     magicalAffinityMaximumStake: 30

@@ -41,3 +41,7 @@
 - Vulcano/Autômato reestruturado com três chassis e estacas internas corretas;
 - aliases de compatibilidade;
 - validador e GitHub Action.
+
+## 2026-12-04 · v2026.12.04.1
+- Magia: a exceção de afinidade mágica de **Somnium** passa a valer para todos os deuses do sonho: Somnos, Somnia, Fântaso e Fobetor (confirmado pela Staff). Com Jano, Libitina e Trivia, essas proles mantêm todas as passivas e as quatro primeiras ativas até a estaca 30 mesmo sendo mágicas; as demais proles mágicas seguem na segunda estaca (29).
+- `data/magia.json` e `magic.js`: `divineAbilityProgression.magicalAffinityDeities` inclui `somnos`, `fantaso` e `fobetor`; aliases `somnus`, `phantasos`, `phantasus` e `phobetor`; novo campo `somniumDeities`.

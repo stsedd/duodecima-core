@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-09",
   "circles": [
     {
       "circle": 1,
@@ -76,7 +76,26 @@
       "divine",
       "rebento"
     ],
-    "hpProgressionPenalty": 2
+    "energyBonus": 20,
+    "energyPerFiveLevels": 5,
+    "hp": {
+      "base": 20,
+      "perDecade": 3
+    }
+  },
+  "arcaneAffinity": {
+    "deities": [
+      "jano",
+      "libitina",
+      "trivia",
+      "somnos",
+      "somnia",
+      "fantaso",
+      "fobetor"
+    ],
+    "energyBonus": 20,
+    "energyPerFiveLevels": 7,
+    "note": "Proles de Jano, Libitina, Trívia e Somnium (Somnos, Somnia, Fântaso e Fobetor): somam +20 de Energia máxima e +7 a cada 5 níveis aos ganhos do despertar."
   },
   "highCircleUses": {
     "6": 2,
@@ -102,7 +121,9 @@
     "Fireball e Lightning Bolt usam o turno completo quando conjurados.",
     "Efeitos anteriormente descritos como 1 minuto passam, em regra, a 3 turnos; controles fortes podem usar 2 turnos.",
     "No despertar, cada ponto retirado de FOR, DES ou CON concede +25 de Energia máxima, até 3 pontos no total.",
-    "Bônus divinos e os +1 concedidos por Rebento de Roma não podem ser sacrificados no despertar mágico."
+    "Bônus divinos e os +1 concedidos por Rebento de Roma não podem ser sacrificados no despertar mágico.",
+    "No despertar, a Energia máxima ganha +20 e mais +5 a cada 5 níveis (retroativo ao nível atual); afinidade arcana soma +20 e +7 a cada 5 níveis.",
+    "HP de mágico: 20 inicial e +3 a cada 10 níveis, no lugar da progressão da prole; CON soma ao inicial e a cada aumento."
   ],
   "divineAbilityProgression": {
     "magicalCharacterDefaultMaximumStake": 29,
@@ -130,10 +151,10 @@
       "fobetor"
     ],
     "exemptPassiveAbilities": true,
-    "exemptFirstActiveAbilities": 4,
-    "magicalAffinityMaximumStake": 30,
+    "exemptFirstActiveAbilities": 0,
+    "magicalAffinityMaximumStake": 29,
     "appliesToInheritedAbilitySource": true,
-    "note": "Proles de Jano, Libitina, Trívia e Somnium (os deuses do sonho: Somnos, Somnia, Fântaso e Fobetor) podem evoluir passivas e quatro primeiras habilidades divinas até a estaca 30, mesmo quando aprendem magia; outras proles mágicas permanecem na segunda estaca (29)."
+    "note": "Personagem mágico evolui habilidades com estacas só até a segunda estaca (29). Passivas e habilidades sem estacas não têm esse limite. A afinidade arcana não isenta desse limite (09/12/2026)."
   },
   "rules": {
     "access": "Um personagem torna-se mágico quando recebe o primeiro círculo; qualquer origem pode despertar magia mediante história, missão, evento, treinamento especial ou recompensa.",
@@ -141,7 +162,7 @@
     "unifiedEnergyPool": "Magia e habilidades divinas consomem a mesma barra de energia. Não existe reserva adicional.",
     "awakening": "Até 3 pontos de FOR, DES ou CON podem ser sacrificados no despertar, concedendo +25 de Energia máxima por ponto; um atributo pode chegar a -1. Bônus divinos não podem ser sacrificados. Ao sacrificar CON, recalcular HP.",
     "attributeInsteadOfImprovement": "Em um nível com ganho de atributo, o mágico pode renunciar permanentemente ao ponto e receber +25 de Energia máxima.",
-    "fragility": "Ao receber um aumento de HP máximo por progressão, mágico recebe 2 HP a menos. Despertar tardio recalcula retroativamente o HP, e sacrifícios de CON também afetam HP.",
+    "fragility": "Todo mágico tem HP inicial 20 e +3 HP a cada 10 níveis, no lugar da progressão da prole; a Constituição soma ao HP inicial e a cada aumento. Despertar tardio recalcula desde o nível 1. Vale também para as linhagens de afinidade arcana. Sacrifícios de CON também afetam o HP.",
     "castingAttribute": "Escolher INT (estudo), FÉ (rituais/devoção) ou CAR (emoção/poder inato) de acordo com a origem da magia; não pode ser trocado por padrão.",
     "circles": "Nove círculos; o nível mínimo não concede desbloqueio automático. Cada novo círculo depende de recompensa e apenas autoriza aprender magias do mesmo nível ou inferior.",
     "learning": "Três magias iniciais de primeiro círculo; outras precisam ser obtidas por loot, grimórios, mentores, rituais, objetos ou recompensas. Sem limite fixo de magias conhecidas. Cada magia deve estar registrada e ter fonte identificada. Ensino entre personagens exige talento de nível 60+.",
@@ -155,7 +176,9 @@
     "focusCrafting": "Três sucessos de Ofício, DT 15, em etapas de 30 minutos. Falha repete etapa após 30 minutos e rola 1d6 de Instabilidade Arcana; falha crítica rola duas vezes. Efeitos narrativos duram uma semana e não alteram números.",
     "cantrips": "Dois truques iniciais sem custo energético; novos truques aprendidos separadamente.",
     "highMagic": "Círculos 6 e 7: duas conjurações cada por descanso longo; círculos 8 e 9: uma cada. O limite é compartilhado pelas magias daquele círculo.",
-    "powers": "Magia não substitui poderes divinos e não concede domínio sobre áreas ou autoridades de outros deuses; feitiços continuam sujeitos a custos, componentes e consequências narrativas."
+    "powers": "Magia não substitui poderes divinos e não concede domínio sobre áreas ou autoridades de outros deuses; feitiços continuam sujeitos a custos, componentes e consequências narrativas.",
+    "awakeningEnergy": "Ao despertar: +20 de Energia máxima e +5 a cada 5 níveis (com a progressão universal, 120 iniciais e +30 a cada 5 níveis). Despertar depois da criação calcula esses bônus pelo nível atual.",
+    "arcaneAffinity": "Jano, Libitina, Trívia e Somnium: mais +20 de Energia máxima e +7 a cada 5 níveis (140 iniciais e +37 a cada 5 níveis). Não isenta da fragilidade mágica nem do limite de estacas, e não antecipa círculos."
   },
   "focusInstabilityTable": [
     "1 — Crescimento Arcano: cresce 1d10 cm; vestimentas e equipamentos acompanham.",

@@ -40,8 +40,10 @@ if (exp.schema !== 'duodecima-kit-workbench') throw new Error('export: unexpecte
 const overlay = exp.overlay || {};
 
 /* ---------- Decisions that are not in the Oficina data ---------- */
-// Levels confirmed by the Staff on 08/12/2026 (Árvore de Habilidades page). Costs come from the Oficina.
+// Levels confirmed by the Staff on 08/12/2026 (Árvore de Habilidades page).
 const LEVELS = [1, 5, 10, 20, 25, 35, 45, 60, 70, 80];
+// Energy cost per slot (H1–H10) confirmed by Edd on 09/12/2026; the Oficina still lists the older costs.
+const COSTS = [10, 20, 30, 40, 60, 75, 90, 105, 115, 130];
 // Access per the upload handoff (08/12/2026) and Edd (09/12: Vênus is VIP); everything else is free.
 const ACCESS = {
   teste: ['iuppiter', 'netuno', 'plutao', 'summanus', 'marte', 'bellona', 'juno', 'proserpina', 'juventas', 'jano'],
@@ -83,8 +85,16 @@ function corrige(deus, id, campos) {
   return campos;
 }
 
-const progression = system.progression.current.map((p, i) => ({ slot: p.slot, level: LEVELS[i], cost: p.cost }));
+const progression = system.progression.current.map((p, i) => ({ slot: p.slot, level: LEVELS[i], cost: COSTS[i] }));
 const progBySlot = new Map(progression.map(p => [p.slot, p]));
+// An ability's own cost follows the slot table unless it is an exception (e.g. 200 at H10): a cost equal to the
+// Oficina's older slot cost, or already equal to the new one, becomes the new slot cost.
+const custoAntigo = new Map(system.progression.current.map(p => [p.slot, p.cost]));
+const custoDe = (a, p) => {
+  const proprio = a.prog && a.prog.cost;
+  if (!p) return proprio || null;
+  return !proprio || proprio === custoAntigo.get(p.slot) || proprio === p.cost ? p.cost : proprio;
+};
 
 /* ---------- Merge files + database overlay ---------- */
 const deities = {};
@@ -208,7 +218,7 @@ for (const ent of index.deities) {
       kind: active ? 'active' : 'passive',
       slot,
       level: p ? p.level : null,
-      cost: active ? (a.prog && a.prog.cost) || (p && p.cost) || null : null,
+      cost: active ? custoDe(a, p) : null,
       domain: a.domain || 'geral',
       origin: a.origin || null,
       mode: src.mode === 'tres' ? 'tres' : 'fixo',

@@ -1,7 +1,7 @@
 {
   "core": "Duodécima Core",
   "schemaVersion": 2,
-  "contentVersion": "2026.12.09.2",
+  "contentVersion": "2026.12.09.3",
   "updatedAt": "2026-12-09",
   "status": "canonical-phase-2",
   "counts": {
@@ -30,6 +30,7 @@
     "kits": "data/kits.json"
   },
   "notes": [
+    "09/12: novos custos de Energia por espaço da árvore (H1 10, H2 20, H3 30, H4 40, H5 60, H6 75, H7 90, H8 105, H9 115, H10 130; exceções como 200 ficam). Magia: despertar dá +20 de Energia máxima e +5 a cada 5 níveis; afinidade arcana (Jano, Libitina, Trívia, Somnium) soma +20 e +7; HP de mágico 20 e +3 a cada 10 níveis; mágico evolui habilidades com estacas só até a segunda, passivas livres.",
     "09/12: data/kits.json marca as trilhas só da prole (domains[].noLegacy): Ambrosia e Néctar, de Juventas, não vem por legado (nem nas trocas do Legado direto nem no Legado composto).",
     "09/12: kits divinos novos em data/kits.json (kits): árvores de habilidades H1–H10 de 52 deuses, geradas da Oficina de Kits Divinos (export de 09/12) por scripts/kits/build.cjs. Fama retirada; Minerva segue sem kit.",
     "08/12: limite de uso de habilidades em data/sistema.json (abilityUseLimit: por missão, metade do bônus de proficiência, arredondada para cima; habilidades com número fixo seguem o próprio texto); Cristal do Aqueronte em equipamentos.json (propriedades a publicar). Poção de Cura Superior 8d4+8 e Lágrimas de Grifo Suprema 3d4+4.",

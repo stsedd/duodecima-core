@@ -1,12 +1,12 @@
 {
   "core": "Duodécima Core",
   "schemaVersion": 2,
-  "contentVersion": "2026.12.08.1",
-  "updatedAt": "2026-12-08",
+  "contentVersion": "2026.12.09.1",
+  "updatedAt": "2026-12-09",
   "status": "canonical-phase-2",
   "counts": {
-    "deities": 54,
-    "kits": 53,
+    "deities": 53,
+    "kits": 52,
     "skills": 26,
     "talents": 32,
     "conditions": 28
@@ -26,9 +26,11 @@
     "magic": "data/magia.json",
     "godsSupplement": "data/proles-2026-10.json",
     "abilityAdjustments": "data/ajustes-habilidades-2026-11.json",
-    "rebentoBlessings": "data/bencaos-rebentos.json"
+    "rebentoBlessings": "data/bencaos-rebentos.json",
+    "kits": "data/kits.json"
   },
   "notes": [
+    "09/12: kits divinos novos em data/kits.json (kits): árvores de habilidades H1–H10 de 52 deuses, geradas da Oficina de Kits Divinos (export de 09/12) por scripts/kits/build.cjs. Fama retirada; Minerva segue sem kit.",
     "08/12: limite de uso de habilidades em data/sistema.json (abilityUseLimit: por missão, metade do bônus de proficiência, arredondada para cima; habilidades com número fixo seguem o próprio texto); Cristal do Aqueronte em equipamentos.json (propriedades a publicar). Poção de Cura Superior 8d4+8 e Lágrimas de Grifo Suprema 3d4+4.",
     "05/12: Bênçãos dos Rebentos em data/bencaos-rebentos.json (rebentoBlessings): uma bênção por Rebento, com texto oficial, personagem e efeitos estruturados para a ficha.",
     "15/11: regras completas de magia, exceções de estaca 30 para proles mágicas, +2 resistência de forja de Vulcano e cinco revisões de habilidades em camada canônica de ajustes.",

@@ -75,7 +75,7 @@ const actualCounts={
 for(const [key,value] of Object.entries(actualCounts)){
   if(Number(m.counts?.[key])!==value)errors.push(`manifest.counts.${key}=${m.counts?.[key]} mas o conteúdo possui ${value}.`);
 }
-if(actualCounts.kits!==53) errors.push('Esperados 53 kits disponíveis.');
+if(actualCounts.kits!==52) errors.push('Esperados 52 kits disponíveis (Fama saiu em 09/12/2026).');
 if(!deity('minerva')||deity('minerva').kitAvailable) errors.push('Minerva deve existir sem kit.');
 
 const skillIds=new Set(s.skills.map(x=>x.id));

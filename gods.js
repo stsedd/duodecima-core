@@ -37,7 +37,6 @@ window.DUODECIMA_GODS = [
   {id:"metus",name:"Metus",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"car",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "con": 1},grantedSkills:["Intimidação"],resource:{name:"Tensão",maxFormula:"4",max:(lvl)=>4}},
   {id:"timor",name:"Timor",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"car",hpBase:20,hpPerDecade:5,bonuses:{"for": 2, "car": 1},grantedSkills:["Intimidação"]},
   {id:"angerona",name:"Angerona",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"int": 2, "fe": 1},grantedSkills:["Percepção"]},
-  {id:"fama",name:"Fama",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"car",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "int": 1},grantedSkills:["Conhecimento Histórico"]},
   {id:"arcus",name:"Arcus",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"car",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "des": 1},grantedSkills:["Etiqueta"]},
   {id:"justitia",name:"Justitia",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"fe": 2, "int": 1},grantedSkills:["Intuição"]},
   {id:"invidia",name:"Invidia",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "int": 1},grantedSkills:["Enganação"]},

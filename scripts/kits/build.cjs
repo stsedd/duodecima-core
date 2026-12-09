@@ -235,7 +235,12 @@ for (const ent of index.deities) {
   const used = new Set(abilities.map(a => a.domain));
   // "Habilidades sem domínio detectado." is the Oficina's own placeholder for the catch-all trail, not a description.
   const trilha = x => (/^Habilidades sem domínio detectado\.?$/.test(clean(x.note)) ? '' : corrige(ent.id, '#' + x.id, { n: texto(clean(x.note)) }).n);
-  const domains = ((d.board && d.board.domains) || []).filter(x => used.has(x.id)).map(x => ({ id: x.id, label: x.label, note: trilha(x) }));
+  // Trails only the deity's own children build: never taken through a Legacy (the direct Legacy swaps, or either
+  // side of a compound Legacy). The Oficina states it in prose only (Juventas forbids "transferir a exclusividade a
+  // outras proles"; confirmed by Edd on 09/12/2026), so it is listed here.
+  const PROLE_ONLY = { juventas: ['ambrosia'] };
+  const soProle = x => (PROLE_ONLY[ent.id] || []).includes(x.id);
+  const domains = ((d.board && d.board.domains) || []).filter(x => used.has(x.id)).map(x => ({ id: x.id, label: x.label, note: trilha(x), ...(soProle(x) ? { noLegacy: true } : {}) }));
   for (const u of used) if (!domains.some(x => x.id === u)) domains.push({ id: u, label: u === 'geral' ? 'Geral' : cap(u), note: '' });
   const order = new Map(domains.map((x, i) => [x.id, i]));
   abilities.sort((a, b) => (a.slot || 0) - (b.slot || 0) || order.get(a.domain) - order.get(b.domain) || a.name.localeCompare(b.name, 'pt'));

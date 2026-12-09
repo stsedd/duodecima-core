@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-09-27",
+  "updatedAt": "2026-12-08",
   "levels": {
     "min": 1,
     "max": 100
@@ -194,6 +194,14 @@
       "cost": 130
     }
   ],
+  "abilityUseLimit": {
+    "formula": "ceil(proficiencyBonus / 2)",
+    "rounding": "up",
+    "per": "missao",
+    "appliesTo": "Habilidades marcadas com \"Habilidade com limite de uso\". Habilidades que já fixam o número de usos seguem o próprio texto.",
+    "text": "Habilidades com limite de uso podem ser usadas, por missão, um número de vezes igual à metade do bônus de proficiência, arredondada para cima.",
+    "decidedAt": "2026-12-08"
+  },
   "rests": {
     "short": {
       "minimum": "1 hora",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-08",
   "materials": [
     {
       "id": "ferro-aco",
@@ -134,6 +134,16 @@
       "sourceClassification": "mitologico-tartaro",
       "sourceRule": "Só pode ser obtido de monstros mitológicos sujeitos ao ciclo de retorno pelo Tártaro. Criaturas mortais, comuns ou não mitológicas não geram Pó de Monstro.",
       "ordinaryCreaturesGenerate": false
+    },
+    {
+      "id": "cristal-do-aqueronte",
+      "name": "Cristal do Aqueronte",
+      "category": "cristal",
+      "usedIn": [
+        "pocao-do-aqueronte"
+      ],
+      "status": "propriedades-a-publicar",
+      "note": "Cristal novo das cavernas de Nazzano. Coleta, preço e propriedades ainda serão publicados pela Staff."
     }
   ],
   "mining": {

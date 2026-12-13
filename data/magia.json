@@ -95,7 +95,11 @@
     ],
     "energyBonus": 20,
     "energyPerFiveLevels": 7,
-    "note": "Proles de Jano, Libitina, Trívia e Somnium (Somnos, Somnia, Fântaso e Fobetor): somam +20 de Energia máxima e +7 a cada 5 níveis aos ganhos do despertar."
+    "note": "Proles de Jano, Libitina, Trívia e Somnium (Somnos, Somnia, Fântaso e Fobetor): somam +20 de Energia máxima e +7 a cada 5 níveis aos ganhos do despertar.",
+    "foreignerExceptions": [
+      "trivia"
+    ],
+    "foreignerNote": "Afinidade arcana vem da prole. Estrangeiros (gregos, celtas, nórdicos e outros) que usam o kit de um deus romano não a recebem: um grego com o kit de Libitina não é prole de Libitina. Única exceção: estrangeiro com o kit de Trívia, e só de Trívia, sem legado (13/12/2026)."
   },
   "highCircleUses": {
     "6": 2,
@@ -178,7 +182,7 @@
     "highMagic": "Círculos 6 e 7: duas conjurações cada por descanso longo; círculos 8 e 9: uma cada. O limite é compartilhado pelas magias daquele círculo.",
     "powers": "Magia não substitui poderes divinos e não concede domínio sobre áreas ou autoridades de outros deuses; feitiços continuam sujeitos a custos, componentes e consequências narrativas.",
     "awakeningEnergy": "Ao despertar: +20 de Energia máxima e +5 a cada 5 níveis (com a progressão universal, 120 iniciais e +30 a cada 5 níveis). Despertar depois da criação calcula esses bônus pelo nível atual.",
-    "arcaneAffinity": "Jano, Libitina, Trívia e Somnium: mais +20 de Energia máxima e +7 a cada 5 níveis (140 iniciais e +37 a cada 5 níveis). Não isenta da fragilidade mágica nem do limite de estacas, e não antecipa círculos."
+    "arcaneAffinity": "Jano, Libitina, Trívia e Somnium: mais +20 de Energia máxima e +7 a cada 5 níveis (140 iniciais e +37 a cada 5 níveis). Não isenta da fragilidade mágica nem do limite de estacas, e não antecipa círculos. Estrangeiros que usam o kit de um deus romano não têm afinidade arcana, exceto com o kit de Trívia, sem legado."
   },
   "focusInstabilityTable": [
     "1 — Crescimento Arcano: cresce 1d10 cm; vestimentas e equipamentos acompanham.",

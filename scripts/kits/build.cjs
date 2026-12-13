@@ -18,7 +18,9 @@
    Player-facing text: the polished texts in scripts/kits/texto/<deity>.cjs replace the workshop
    text when the source hash still matches; everything is converted from "a prole" to "você".
    Then limpa.cjs strips workshop leftovers (pasted Discord messages, emoji codes, change history)
-   and correcoes.cjs applies one-off fixes per card. Line breaks of the workshop text are kept. */
+   and correcoes.cjs applies one-off fixes per card. Line breaks of the workshop text are kept.
+   Last, erratas.cjs applies staff rule errata per card (whole fields; also applied to the published
+   kits.json by aplicar-erratas.cjs). */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -26,6 +28,7 @@ const crypto = require('crypto');
 const voce = require('./voce.cjs');
 const limpa = require('./limpa.cjs');
 const CORRECOES = require('./correcoes.cjs');
+const ERRATAS = require('./erratas.cjs');
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, v, i, a) => (v.startsWith('--') ? acc.concat([[v.slice(2), a[i + 1]]]) : acc), []));
 if (!args.oficina || !args.export) { console.error('usage: build.cjs --oficina <dir> --export <file>'); process.exit(1); }
@@ -254,6 +257,8 @@ for (const ent of index.deities) {
   for (const u of used) if (!domains.some(x => x.id === u)) domains.push({ id: u, label: u === 'geral' ? 'Geral' : cap(u), note: '' });
   const order = new Map(domains.map((x, i) => [x.id, i]));
   abilities.sort((a, b) => (a.slot || 0) - (b.slot || 0) || order.get(a.domain) - order.get(b.domain) || a.name.localeCompare(b.name, 'pt'));
+  // Erratas de regra da staff (scripts/kits/erratas.cjs), por cima do texto da Oficina.
+  for (const a of abilities) { const f = ERRATAS[ent.id + ':' + a.id]; if (f) f(a); }
 
   const access = CLOSED[ent.id] ? 'fechado' : ACCESS.teste.includes(ent.id) ? 'teste' : ACCESS.vip.includes(ent.id) ? 'vip' : 'livre';
   if ((d.access || 'livre') !== access && !CLOSED[ent.id]) log.accessDiff.push(`${ent.id}: Oficina=${d.access} handoff=${access}`);

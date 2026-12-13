@@ -20056,7 +20056,7 @@
           "cost": null,
           "summary": "Dor não tira Letum do caminho. Peso também não. Cansaço tenta, falha e passa vergonha. Seus filhos continuam avançando mesmo quando o corpo já deveria estar pedindo pausa, gelo e uma conversa honesta com um curandeiro.",
           "tiers": [],
-          "note": "A prole resiste narrativamente à dor, podendo continuar agindo, andando, falando ou lutando mesmo sob desgaste físico intenso, desde que ainda esteja consciente e capaz de agir. · Sempre que sofrer dano, recebe 1 marca de Ruína. As marcas seguem as regras de Acúmulo de Ruína. Dano mínimo, dano ambiental irrelevante ou dano causado de propósito para farmar Ruína pode ser ignorado pelo narrador.",
+          "note": "A prole resiste narrativamente à dor, podendo continuar agindo, andando, falando ou lutando mesmo sob desgaste físico intenso, desde que ainda esteja consciente e capaz de agir. · Uma vez por rodada, quando sofrer dano, recebe 1 marca de Ruína. As marcas seguem as regras de Acúmulo de Ruína. Dano mínimo, dano ambiental irrelevante ou dano causado de propósito para farmar Ruína pode ser ignorado pelo narrador.",
           "blocks": [
             {
               "type": "description",
@@ -20064,7 +20064,7 @@
             },
             {
               "type": "note",
-              "text": "A prole resiste narrativamente à dor, podendo continuar agindo, andando, falando ou lutando mesmo sob desgaste físico intenso, desde que ainda esteja consciente e capaz de agir. · Sempre que sofrer dano, recebe 1 marca de Ruína. As marcas seguem as regras de Acúmulo de Ruína. Dano mínimo, dano ambiental irrelevante ou dano causado de propósito para farmar Ruína pode ser ignorado pelo narrador."
+              "text": "A prole resiste narrativamente à dor, podendo continuar agindo, andando, falando ou lutando mesmo sob desgaste físico intenso, desde que ainda esteja consciente e capaz de agir. · Uma vez por rodada, quando sofrer dano, recebe 1 marca de Ruína. As marcas seguem as regras de Acúmulo de Ruína. Dano mínimo, dano ambiental irrelevante ou dano causado de propósito para farmar Ruína pode ser ignorado pelo narrador."
             }
           ]
         },

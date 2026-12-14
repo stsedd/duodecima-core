@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-10-02",
+  "updatedAt": "2026-12-14",
   "defaultMode": "unique",
   "modes": {
     "unique": "O talento só pode ser adquirido uma vez, salvo texto explícito em contrário.",
@@ -39,6 +39,9 @@
     "ataque-descuidado": {"mode":"unique"},
     "mestre-escudos": {"mode":"unique"},
     "iniciado-magia": {"mode":"unique"},
-    "adepto-magico": {"mode":"unique"}
+    "adepto-magico": {"mode":"unique"},
+    "escultor-poder": {"mode":"unique"},
+    "escultor-magia": {"mode":"unique"},
+    "sentinela": {"mode":"unique"}
   }
 }

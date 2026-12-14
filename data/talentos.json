@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-10-02",
-  "count": 32,
+  "updatedAt": "2026-12-14",
+  "count": 35,
   "talents": [
     {"id":"ataque-extra","name":"Ataque Extra","minLevel":30,"description":"Ao realizar um ataque, você pode fazer um ataque a mais. A narração fica a seu critério, podendo ser desde dois cortes com a espada, personalização de armas ou apenas ataques rápidos.","repeatable":false,"params":[],"automation":null,"manual":false},
     {"id":"expert","name":"Expert","minLevel":1,"description":"Você ganha proficiência em uma nova perícia. Além disso, escolha duas perícias nas quais você possua proficiência. Seu bônus de proficiência é dobrado ao realizar testes com essas duas perícias.","repeatable":false,"params":["skill","expertise1","expertise2"],"automation":null,"manual":false},
@@ -34,6 +34,9 @@
     {"id":"ataque-descuidado","name":"Ataque Descuidado","minLevel":1,"description":"No início do seu turno, você pode escolher atacar de forma descuidada. Ao fazer isso, você tem vantagem nas suas jogadas de ataque, não incluindo o uso de habilidades que permitam realizar um ataque, mas jogadas de ataque contra você também são feitas com vantagem.","repeatable":false,"params":[],"automation":null,"manual":true},
     {"id":"mestre-escudos","name":"Mestre de Escudos","minLevel":1,"description":"Você pode adicionar todo o seu bônus de proficiência na Defesa quando estiver empunhando um escudo, em vez de apenas metade, como de costume.","repeatable":false,"params":[],"automation":"shield","manual":false},
     {"id":"iniciado-magia","name":"Iniciado em Magia","minLevel":1,"description":"Você aprende dois cantrips da lista de cantrips. Você não precisa ser um conjurador para isso.","repeatable":false,"params":[],"automation":null,"manual":true},
-    {"id":"adepto-magico","name":"Adepto Mágico","minLevel":60,"description":"Você aprendeu a fazer o melhor uso possível da sua magia e, consequentemente, consegue repassar seus ensinamentos para outras pessoas. Ao adquirir este talento, você pode ensinar as magias que possui a qualquer outro jogador que seja adepto ao uso de magia. As magias precisam ser de um nível que o conjurador que está aprendendo possa conjurar.","repeatable":false,"params":[],"automation":null,"manual":true}
+    {"id":"adepto-magico","name":"Adepto Mágico","minLevel":60,"description":"Você aprendeu a fazer o melhor uso possível da sua magia e, consequentemente, consegue repassar seus ensinamentos para outras pessoas. Ao adquirir este talento, você pode ensinar as magias que possui a qualquer outro jogador que seja adepto ao uso de magia. As magias precisam ser de um nível que o conjurador que está aprendendo possa conjurar.","repeatable":false,"params":[],"automation":null,"manual":true},
+    {"id":"escultor-poder","name":"Escultor de Poder","minLevel":1,"description":"Quando uma habilidade sua necessitar um efeito em área, você pode escolher um número de criaturas igual ao seu bônus de proficiência para não serem afetadas por ela.","repeatable":false,"params":[],"automation":null,"manual":true},
+    {"id":"escultor-magia","name":"Escultor de Magia","minLevel":1,"description":"Quando uma magia sua necessitar um efeito em área, você pode escolher um número de criaturas igual ao seu bônus de proficiência para não serem afetadas por ela.","repeatable":false,"params":[],"automation":null,"manual":true},
+    {"id":"sentinela","name":"Sentinela","minLevel":1,"description":"Uma vez por rodada, quando uma criatura ao alcance de sua arma corpo a corpo tentar se afastar voluntariamente, pode realizar um ataque básico contra ela. Em acerto, a criatura não consegue se mover pra longe de você.","repeatable":false,"params":[],"automation":null,"manual":true}
   ]
 }

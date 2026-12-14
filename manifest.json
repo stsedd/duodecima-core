@@ -1,7 +1,7 @@
 {
   "core": "Duodécima Core",
   "schemaVersion": 2,
-  "contentVersion": "2026.12.14.2",
+  "contentVersion": "2026.12.14.3",
   "updatedAt": "2026-12-14",
   "status": "canonical-phase-2",
   "counts": {
@@ -30,6 +30,7 @@
     "kits": "data/kits.json"
   },
   "notes": [
+    "14/12: O Último Aprendiz pode ser escolhida de novo na H4 (repeatSlots: [4]) para um segundo Ensinamento (kits.json).",
     "14/12: Sentinela deixa explícito que é reação (talentos.json).",
     "14/12: talentos novos Escultor de Poder, Escultor de Magia e Sentinela (talentos.json, nível 1, sem automação).",
     "13/12: erratas de habilidades em scripts/kits/erratas.cjs (aplicadas ao kits.json e no build): Persistência Brutal (Ruína uma vez por rodada), O Lobo de Marte (não acumula), Câmara Mortuária (HP temporário de 2× e 3× o nível), Presságio Celeste (texto de efeito separado) e O Último Aprendiz (escolha do Ensinamento). Magia: afinidade arcana não vale para estrangeiros, exceto com o kit de Trívia, sem legado (magia.json arcaneAffinity.foreignerExceptions).",

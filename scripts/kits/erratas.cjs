@@ -41,7 +41,10 @@ module.exports = {
   },
 
   // 13/12/2026 · O Último Aprendiz (Ensinamentos de Febo): a ficha passa a oferecer a escolha.
+  // 14/12/2026 · …e pode ser escolhida de novo na H4 (cópia com um segundo Ensinamento, diferente do primeiro).
   'febo:v-ultimo-aprendiz': a => {
+    troca(a, 'effect', 'Pode ser escolhida de novo em slots posteriores para aprender outro Ensinamento.', 'Pode ser escolhida de novo na H4 para aprender outro Ensinamento.');
+    a.repeatSlots = [4];
     a.choices = [{
       id: 'ensinamento', label: 'Ensinamento aprendido', mode: 'persistent', choose: 1, allowReplace: true,
       options: [

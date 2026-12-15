@@ -16,6 +16,12 @@ module.exports = {
     troca(a, 'effect', 'Sempre que sofrer dano, recebe 1 marca de Ruína.', 'Uma vez por rodada, quando sofrer dano, recebe 1 marca de Ruína.');
   },
 
+  // 14/12/2026 · Criação Fantástica (Fântaso): o objeto animado cura Sanidade em vez de causar dano de Sanidade.
+  'fantaso:v-criacao-fantastica': a => {
+    troca(a, 'effect', 'ataca (1d6 + Carisma de dano psíquico ou de Sanidade), bloqueia',
+      'ataca (1d6 + Carisma de dano psíquico), cura 1d6 + Carisma de Sanidade de um aliado, bloqueia');
+  },
+
   // 13/12/2026 · O Lobo de Marte: deixar claro que não acumula.
   'marte:r-lobo-de-marte': a => {
     a.effect = 'Quando uma criatura lhe causar dano, o seu próximo ataque com arma, até o fim do seu próximo turno, causa +2 de dano. Não acumula: mesmo que várias criaturas causem dano a você antes do ataque, o bônus continua +2 (nunca +4, +6 e assim por diante).';

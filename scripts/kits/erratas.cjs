@@ -24,6 +24,14 @@ module.exports = {
     troca(a, 'effect', 'ataca (1d6 + Carisma de dano psíquico), cura 1d6 + Carisma de Sanidade de um aliado, bloqueia', novo);
   },
 
+  // 15/12/2026 · Carro do Sol (Febo): o aliado levado no carro precisa estar adjacente a você.
+  'febo:r-carro-do-sol': a => {
+    if (!Array.isArray(a.stakes)) return;
+    a.stakes = a.stakes.map(t => t
+      .replace('Você e um aliado voam', 'Você e um aliado adjacente voam')
+      .replace(/^Dois aliados\.$/, 'Dois aliados adjacentes.'));
+  },
+
   // 13/12/2026 · O Lobo de Marte: deixar claro que não acumula.
   'marte:r-lobo-de-marte': a => {
     a.effect = 'Quando uma criatura lhe causar dano, o seu próximo ataque com arma, até o fim do seu próximo turno, causa +2 de dano. Não acumula: mesmo que várias criaturas causem dano a você antes do ataque, o bônus continua +2 (nunca +4, +6 e assim por diante).';

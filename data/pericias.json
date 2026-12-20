@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-09-22",
-  "count": 26,
+  "updatedAt": "2026-12-20",
+  "count": 25,
   "skills": [
     {
       "id": "atletismo",
@@ -161,7 +161,7 @@
       "id": "manipulacao",
       "name": "Manipulação",
       "attribute": "car",
-      "description": "Blefar, mentir e manipular sem ser descoberto.",
+      "description": "Blefar, mentir, criar histórias falsas, disfarçar intenções e induzir outros ao erro sem ser descoberto.",
       "documentationStatus": "documented"
     },
     {
@@ -176,13 +176,6 @@
       "name": "Persuasão",
       "attribute": "car",
       "description": "Convencer, negociar, encantar e inspirar confiança.",
-      "documentationStatus": "documented"
-    },
-    {
-      "id": "enganacao",
-      "name": "Enganação",
-      "attribute": "car",
-      "description": "Criar histórias falsas, disfarçar intenções, sustentar blefes e induzir outros ao erro por fala ou comportamento.",
       "documentationStatus": "documented"
     }
   ]

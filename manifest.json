@@ -7,7 +7,7 @@
   "counts": {
     "deities": 53,
     "kits": 52,
-    "skills": 26,
+    "skills": 25,
     "talents": 35,
     "conditions": 28
   },
@@ -61,7 +61,7 @@
     "Regras de Legado e sacrifício do despertar mágico permanecem estruturadas; sacrifícios físicos podem levar FOR/DES/CON abaixo de zero.",
     "Celtas estão liberados e podem aparecer como estrangeiros; a regra está estruturada em data/origens.json.",
     "Pó de Monstro é material de procedência mitológica ligado ao ciclo do Tártaro; criaturas comuns ou mortais não o geram.",
-    "Estratégia e Enganação possuem descrições canônicas completas.",
+    "Estratégia possui descrição canônica completa. Enganação foi incorporada a Manipulação (20/12/2026).",
     "A política de repetição e acumulação de todos os talentos está explicitada em data/talento-acumulo.json.",
     "Magia tem fonte estruturada em data/magia.json. Custos finais por círculo: 20, 45, 70, 95, 120, 150, 185, 225 e 270 Energia; truques custam 0.",
     "Vis: HP inicial 30 + Constituição; a cada 10 níveis, +5 + Constituição no HP máximo.",

@@ -39,7 +39,7 @@ window.DUODECIMA_GODS = [
   {id:"angerona",name:"Angerona",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"int": 2, "fe": 1},grantedSkills:["Percepção"]},
   {id:"arcus",name:"Arcus",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"car",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "des": 1},grantedSkills:["Etiqueta"]},
   {id:"justitia",name:"Justitia",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"fe": 2, "int": 1},grantedSkills:["Intuição"]},
-  {id:"invidia",name:"Invidia",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "int": 1},grantedSkills:["Enganação"]},
+  {id:"invidia",name:"Invidia",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "int": 1},grantedSkills:["Manipulação"]},
   {id:"discordia",name:"Discórdia",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"car",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "int": 1},grantedSkills:["Manipulação"]},
   {id:"fortuna",name:"Fortuna",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"fe",hpBase:20,hpPerDecade:5,bonuses:{"fe": 2},skillBonuses:{"Agilidade": 1},grantedSkills:["Mãos Leves"]},
   {id:"concordia",name:"Concordia",group:"Numina",source:'Guia consolidado · 04/09/2026',casting:"car",hpBase:20,hpPerDecade:5,bonuses:{"car": 2, "fe": 1},grantedSkills:["Persuasão"]},

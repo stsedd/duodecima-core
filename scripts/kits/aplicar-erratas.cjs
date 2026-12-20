@@ -12,13 +12,14 @@ const kits = JSON.parse(fs.readFileSync(ARQ, 'utf8'));
 const usadas = new Set();
 for (const d of kits.deities) {
   for (const a of d.abilities) {
+    ERRATAS['*'](a);
     const f = ERRATAS[d.id + ':' + a.id];
     if (!f) continue;
     f(a);
     usadas.add(d.id + ':' + a.id);
   }
 }
-const faltam = Object.keys(ERRATAS).filter(k => !usadas.has(k));
+const faltam = Object.keys(ERRATAS).filter(k => k !== '*' && !usadas.has(k));
 fs.writeFileSync(ARQ, JSON.stringify(kits) + '\n');
 console.log(`erratas aplicadas: ${usadas.size}` + (faltam.length ? `; sem carta correspondente: ${faltam.join(', ')}` : ''));
 if (faltam.length) process.exitCode = 1;

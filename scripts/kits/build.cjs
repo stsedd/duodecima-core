@@ -258,7 +258,7 @@ for (const ent of index.deities) {
   const order = new Map(domains.map((x, i) => [x.id, i]));
   abilities.sort((a, b) => (a.slot || 0) - (b.slot || 0) || order.get(a.domain) - order.get(b.domain) || a.name.localeCompare(b.name, 'pt'));
   // Erratas de regra da staff (scripts/kits/erratas.cjs), por cima do texto da Oficina.
-  for (const a of abilities) { const f = ERRATAS[ent.id + ':' + a.id]; if (f) f(a); }
+  for (const a of abilities) { const f = ERRATAS[ent.id + ':' + a.id]; if (f) f(a); ERRATAS['*'](a); }
 
   const access = CLOSED[ent.id] ? 'fechado' : ACCESS.teste.includes(ent.id) ? 'teste' : ACCESS.vip.includes(ent.id) ? 'vip' : 'livre';
   if ((d.access || 'livre') !== access && !CLOSED[ent.id]) log.accessDiff.push(`${ent.id}: Oficina=${d.access} handoff=${access}`);

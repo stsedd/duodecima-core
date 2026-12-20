@@ -23,6 +23,5 @@ window.DUODECIMA_SKILLS = [
   {name:"Atuação",attr:"car"},
   {name:"Manipulação",attr:"car"},
   {name:"Intimidação",attr:"car"},
-  {name:"Persuasão",attr:"car"},
-  {name:"Enganação",attr:"car"}
+  {name:"Persuasão",attr:"car"}
 ];

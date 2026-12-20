@@ -10,7 +10,17 @@ const troca = (a, campo, de, para) => {
   if (typeof a[campo] === 'string' && a[campo].includes(de)) a[campo] = a[campo].split(de).join(para);
 };
 
+// Regras que valem para todas as cartas (chave "*"), aplicadas depois das erratas por carta.
+// 20/12/2026 · Enganação saiu do sistema e foi incorporada a Manipulação.
+const PARA_TODAS = a => {
+  for (const campo of Object.keys(a)) {
+    if (typeof a[campo] === 'string') troca(a, campo, 'Enganação', 'Manipulação');
+    else if (Array.isArray(a[campo])) a[campo] = a[campo].map(t => (typeof t === 'string' ? t.split('Enganação').join('Manipulação') : t));
+  }
+};
+
 module.exports = {
+  '*': PARA_TODAS,
   // 13/12/2026 · Persistência Brutal: a marca de Ruína por dano vale uma vez por rodada.
   'letum:persistencia-brutal': a => {
     troca(a, 'effect', 'Sempre que sofrer dano, recebe 1 marca de Ruína.', 'Uma vez por rodada, quando sofrer dano, recebe 1 marca de Ruína.');

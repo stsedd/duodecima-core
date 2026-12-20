@@ -46,7 +46,7 @@ module.exports = {
     '1 ação. Uma criatura que entenda você, a até 10 m, faz Resistência de Fé; em falha, segue uma sugestão simples e não autodestrutiva por até 1 hora (em combate, até o fim do próximo turno dela).'),
   'v-metamorfose': L('eea8087bf4',
     'Beleza é forma, e forma é negociável. Você altera aparência, voz e presença, não como ilusão barata, mas como aquela versão cuidadosamente editada da realidade que todo mundo finge que não usa.',
-    '1 ação. Por uma cena, altera aparência, voz, cheiro e presença, ou assume a aparência geral de alguém de porte semelhante que tenha observado bem; +2 em Enganação e Atuação ligadas à forma. Não muda atributos nem concede conhecimentos.'),
+    '1 ação. Por uma cena, altera aparência, voz, cheiro e presença, ou assume a aparência geral de alguém de porte semelhante que tenha observado bem; +2 em Manipulação e Atuação ligadas à forma. Não muda atributos nem concede conhecimentos.'),
   'r-olhar-encantador': L('593e3344d0',
     'Um olhar, e o inimigo hesita. Levantar a arma contra você de repente parece grosseria, e ele não sabe explicar por quê.',
     '1 ação. Uma criatura a até 15 m faz Resistência de Fé; em falha, não pode atacar você até o fim do próximo turno dela (termina se você a atacar).'),

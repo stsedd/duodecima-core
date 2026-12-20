@@ -56,7 +56,7 @@ A fase 2 consolida dados que precisam permanecer sincronizados entre os produtos
 - **Celtas estão liberados** e podem aparecer como **estrangeiros**; a regra está em `data/origens.json`.
 - **Bronze Celestial não afeta criaturas mortais**; restrições de alvo agora ficam em `materials[].targeting`.
 - **Pó de Monstro** só possui procedência válida em monstros mitológicos sujeitos ao ciclo de retorno pelo Tártaro; criaturas mortais, comuns ou não mitológicas não o geram.
-- **Estratégia** e **Enganação** receberam descrições canônicas completas.
+- **Estratégia** recebeu descrição canônica completa. **Enganação** foi incorporada a **Manipulação** em 20/12/2026.
 - Todos os talentos possuem política explícita em `data/talento-acumulo.json`: único, acumulativo, parametrizado ou repetível sem acúmulo adicional.
 - O validador passou a conferir contagens do manifest, descrições de perícias, materiais, origem celta, políticas de talento e referências estruturadas.
 

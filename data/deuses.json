@@ -6171,7 +6171,7 @@
               "min": 30,
               "max": null,
               "label": "30+",
-              "text": "quando tentar se passar por outra pessoa em cena social ou teatral, trata qualquer resultado 7 ou menor no d20 como 8 em testes de Atuação ou Enganação relacionados à imitação."
+              "text": "quando tentar se passar por outra pessoa em cena social ou teatral, trata qualquer resultado 7 ou menor no d20 como 8 em testes de Atuação ou Manipulação relacionados à imitação."
             }
           ],
           "note": "",
@@ -6202,7 +6202,7 @@
                   "min": 30,
                   "max": null,
                   "label": "30+",
-                  "text": "quando tentar se passar por outra pessoa em cena social ou teatral, trata qualquer resultado 7 ou menor no d20 como 8 em testes de Atuação ou Enganação relacionados à imitação."
+                  "text": "quando tentar se passar por outra pessoa em cena social ou teatral, trata qualquer resultado 7 ou menor no d20 como 8 em testes de Atuação ou Manipulação relacionados à imitação."
                 }
               ]
             }
@@ -18828,7 +18828,7 @@
           "cost": null,
           "summary": "Filhos de Fântaso enxergam pessoas como histórias andando. O herói que finge não ter medo, a vilã que só queria ser vista, o bobo que sabe mais do que diz, o monstro usando perfume caro. Eles leem arquétipos, metáforas e papéis sociais com uma facilidade irritante para quem achava que estava sendo misterioso.",
           "tiers": [],
-          "note": "Uma vez por cena, pode rolar 1d6 e somar o resultado a um teste de Intuição, Atuação, Persuasão, Enganação, criatividade, leitura emocional ou interpretação simbólica. · Também pode usar essa inspiração para conceder o dado a um aliado, desde que narre como o inspira através de imagem, metáfora, fala ou performance. O dado deve ser usado antes do resultado final da rolagem ser definido.",
+          "note": "Uma vez por cena, pode rolar 1d6 e somar o resultado a um teste de Intuição, Atuação, Persuasão, Manipulação, criatividade, leitura emocional ou interpretação simbólica. · Também pode usar essa inspiração para conceder o dado a um aliado, desde que narre como o inspira através de imagem, metáfora, fala ou performance. O dado deve ser usado antes do resultado final da rolagem ser definido.",
           "blocks": [
             {
               "type": "description",
@@ -18836,7 +18836,7 @@
             },
             {
               "type": "note",
-              "text": "Uma vez por cena, pode rolar 1d6 e somar o resultado a um teste de Intuição, Atuação, Persuasão, Enganação, criatividade, leitura emocional ou interpretação simbólica. · Também pode usar essa inspiração para conceder o dado a um aliado, desde que narre como o inspira através de imagem, metáfora, fala ou performance. O dado deve ser usado antes do resultado final da rolagem ser definido."
+              "text": "Uma vez por cena, pode rolar 1d6 e somar o resultado a um teste de Intuição, Atuação, Persuasão, Manipulação, criatividade, leitura emocional ou interpretação simbólica. · Também pode usar essa inspiração para conceder o dado a um aliado, desde que narre como o inspira através de imagem, metáfora, fala ou performance. O dado deve ser usado antes do resultado final da rolagem ser definido."
             }
           ]
         },
@@ -21776,7 +21776,7 @@
               "min": 16,
               "max": 29,
               "label": "16–29",
-              "text": "enquanto as duplicatas durarem, a prole recebe +1 em defesa, magia e testes de Enganação ou Furtividade."
+              "text": "enquanto as duplicatas durarem, a prole recebe +1 em defesa, magia e testes de Manipulação ou Furtividade."
             },
             {
               "id": "30+",
@@ -21807,7 +21807,7 @@
                   "min": 16,
                   "max": 29,
                   "label": "16–29",
-                  "text": "enquanto as duplicatas durarem, a prole recebe +1 em defesa, magia e testes de Enganação ou Furtividade."
+                  "text": "enquanto as duplicatas durarem, a prole recebe +1 em defesa, magia e testes de Manipulação ou Furtividade."
                 },
                 {
                   "id": "30+",
@@ -42731,7 +42731,7 @@
       },
       "skillBonuses": {},
       "grantedSkills": [
-        "enganacao"
+        "manipulacao"
       ],
       "skillChoices": [],
       "resource": null,
@@ -42983,7 +42983,7 @@
               "min": 16,
               "max": 29,
               "label": "16–29",
-              "text": "recebe +2 em Enganação para fingir pertencer ao mesmo círculo social, ambiente ou grupo observado."
+              "text": "recebe +2 em Manipulação para fingir pertencer ao mesmo círculo social, ambiente ou grupo observado."
             },
             {
               "id": "30+",
@@ -43014,7 +43014,7 @@
                   "min": 16,
                   "max": 29,
                   "label": "16–29",
-                  "text": "recebe +2 em Enganação para fingir pertencer ao mesmo círculo social, ambiente ou grupo observado."
+                  "text": "recebe +2 em Manipulação para fingir pertencer ao mesmo círculo social, ambiente ou grupo observado."
                 },
                 {
                   "id": "30+",
@@ -49982,7 +49982,7 @@
               "min": 30,
               "max": null,
               "label": "30+",
-              "text": "a metamorfose se torna mais convincente e pode incluir roupas aparentes, marcas, postura e voz. Recebe +2 em testes de Enganação ou Atuação relacionados ao disfarce."
+              "text": "a metamorfose se torna mais convincente e pode incluir roupas aparentes, marcas, postura e voz. Recebe +2 em testes de Manipulação ou Atuação relacionados ao disfarce."
             }
           ],
           "note": "",
@@ -50013,7 +50013,7 @@
                   "min": 30,
                   "max": null,
                   "label": "30+",
-                  "text": "a metamorfose se torna mais convincente e pode incluir roupas aparentes, marcas, postura e voz. Recebe +2 em testes de Enganação ou Atuação relacionados ao disfarce."
+                  "text": "a metamorfose se torna mais convincente e pode incluir roupas aparentes, marcas, postura e voz. Recebe +2 em testes de Manipulação ou Atuação relacionados ao disfarce."
                 }
               ]
             }
